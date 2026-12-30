@@ -25,7 +25,7 @@ Short-distance commuters often rely on private petrol cars for last-mile travel 
 
 | Home | Booking | Confirmation | Tickets | Trip Detail |
 | :---: | :---: | :---: | :---: | :---: |
-| [Add Image] | [Add Image] | [Add Image] | [Add Image] | [Add Image] |
+| <img width="402" height="883" alt="image" src="https://github.com/user-attachments/assets/b7790b65-eb11-44c5-b88f-a5ef3effc6cc" /> | <img width="397" height="885" alt="image" src="https://github.com/user-attachments/assets/81c9fe52-3c66-4d12-ba7b-4d816e9be737" /> | <img width="398" height="890" alt="image" src="https://github.com/user-attachments/assets/457d399b-54b3-4783-837e-d846b377efc0" /> | <img width="395" height="873" alt="image" src="https://github.com/user-attachments/assets/84b884fa-d135-417a-8c54-3cfd96b159d9" /> | <img width="398" height="885" alt="image" src="https://github.com/user-attachments/assets/8798e646-5b94-41a2-a0e8-981b5e1b636f" /> |
 
 ## Tech Stack
 - **Language & UI:** Kotlin, Jetpack Compose, Material 3, Material Icons Extended
