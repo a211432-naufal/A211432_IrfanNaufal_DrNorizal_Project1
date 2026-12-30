@@ -35,7 +35,7 @@ Short-distance commuters often rely on private petrol cars for last-mile travel 
 ## Setup Instructions
 1. Clone this repository:
    ```bash
-   git clone [https://github.com/YOUR-USERNAME/A211432_IrfanNaufal_DrNorizal_Project1.git](https://github.com/IrfanNaufal/A211432_IrfanNaufal_DrNorizal_Project1.git)
+   git clone [https://github.com/IrfanNaufal/A211432_IrfanNaufal_DrNorizal_Project1.git](https://github.com/IrfanNaufal/A211432_IrfanNaufal_DrNorizal_Project1.git)
    ```
 2. Open the folder in **Android Studio**.
 3. Wait for Gradle to finish syncing (`Sync Now` if prompted).
